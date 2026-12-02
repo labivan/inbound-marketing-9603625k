@@ -99,7 +99,7 @@ El prototipo web se basa en un trabajo de investigación extenso que incluye:
 
 ## 👁️ Contador de Visitas
 
-![Visitas al repositorio](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Flabivan%2Finbound-marketing-9603625k&count_bg=%2310b981&title_bg=%230f172a&icon=&icon_color=%23E7E7E7&title=visitas&edge_flat=false)
+
 
 ---
 
