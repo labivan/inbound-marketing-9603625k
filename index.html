@@ -4,13 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inbound Marketing Decision Lab</title>
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    
     <script>
         tailwind.config = {
             theme: {
@@ -18,10 +14,10 @@
                     fontFamily: { sans: ['Inter', 'sans-serif'] },
                     colors: {
                         brand: {
-                            dark: '#0f172a',    // Slate 900
-                            primary: '#2563eb', // Blue 600
-                            accent: '#10b981',  // Emerald 500
-                            light: '#f8fafc'    // Slate 50
+                            dark: '#0f172a',
+                            primary: '#2563eb',
+                            accent: '#10b981',
+                            light: '#f8fafc'
                         }
                     }
                 }
@@ -29,7 +25,6 @@
         }
     </script>
     <style>
-        /* Barra de progreso de lectura */
         #progress-bar {
             width: 0%;
             height: 4px;
@@ -40,17 +35,14 @@
             z-index: 100;
             transition: width 0.1s;
         }
-        /* Ocultar scrollbar en tabs pero permitir scroll */
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
 <body class="bg-brand-light text-slate-800 antialiased">
 
-    <!-- Barra de Progreso -->
     <div id="progress-bar"></div>
 
-    <!-- Navegación -->
     <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 top-0">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
@@ -58,7 +50,6 @@
                     <i class="fa-solid fa-bullseye text-brand-primary text-2xl"></i>
                     <span class="font-bold text-xl tracking-tight text-brand-dark">IM Decision Lab</span>
                 </div>
-                <!-- Desktop Menu -->
                 <div class="hidden md:flex space-x-8">
                     <a href="#inicio" class="text-slate-600 hover:text-brand-primary font-medium transition">Inicio</a>
                     <a href="#comparativa" class="text-slate-600 hover:text-brand-primary font-medium transition">Outbound vs Inbound</a>
@@ -67,7 +58,6 @@
                     <a href="#calculadora" class="text-slate-600 hover:text-brand-primary font-medium transition">Calculadora ROI</a>
                     <a href="#casos" class="text-slate-600 hover:text-brand-primary font-medium transition">Casos</a>
                 </div>
-                <!-- Mobile Menu Button -->
                 <div class="md:hidden flex items-center">
                     <button id="mobile-menu-btn" class="text-slate-600 hover:text-brand-primary focus:outline-none">
                         <i class="fa-solid fa-bars text-2xl"></i>
@@ -75,7 +65,6 @@
                 </div>
             </div>
         </div>
-        <!-- Mobile Menu Panel -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                 <a href="#inicio" class="block px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-brand-primary rounded-md">Inicio</a>
@@ -86,7 +75,6 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-brand-dark overflow-hidden">
         <div class="absolute inset-0 opacity-20">
             <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1920&q=80" alt="Background" class="w-full h-full object-cover">
@@ -103,7 +91,7 @@
                 Laboratorio de decisión estratégica para la implementación de Inbound Marketing en el mercado mexicano. Datos, metodología y ROI comprobable.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="#calculadora" class="px-8 py-4 bg-brand-accent hover:bg-emerald-600 text-white font-bold rounded-lg shadow-lg hover:shadow-emerald-500/30 transition-all transform hover:-translate-y-1">
+                <a href="#calculadora" class="px-8 py-4 bg-brand-accent hover:bg-emerald-600 text-white font-bold rounded-lg shadow-lg transition-all transform hover:-translate-y-1">
                     <i class="fa-solid fa-calculator mr-2"></i> Probar Calculadora ROI
                 </a>
                 <a href="#flywheel" class="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-lg border border-white/20 transition-all backdrop-blur-sm">
@@ -113,15 +101,13 @@
         </div>
     </section>
 
-    <!-- Comparativa Outbound vs Inbound -->
     <section id="comparativa" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold text-brand-dark">El Cambio de Paradigma</h2>
-                <p class="mt-4 text-slate-600 max-w-2xl mx-auto">La saturación publicitaria y el ad-blocking han roto el modelo tradicional. El inbound construye activos, no solo gastos.</p>
+                <p class="mt-4 text-slate-600 max-w-2xl mx-auto">La saturación publicitaria y el ad-blocking han roto el modelo tradicional.</p>
             </div>
             <div class="grid md:grid-cols-2 gap-8">
-                <!-- Outbound -->
                 <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 hover:shadow-lg transition-shadow">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600">
@@ -130,14 +116,12 @@
                         <h3 class="text-2xl font-bold text-slate-800">Outbound (Push)</h3>
                     </div>
                     <ul class="space-y-4 text-slate-600">
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-500 mt-1"></i> <span>Interrumpe al usuario (Ads, Cold Calls).</span></li>
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-500 mt-1"></i> <span>CAC (Costo de Adquisición) en aumento constante.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-500 mt-1"></i> <span>Interrumpe al usuario.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-500 mt-1"></i> <span>CAC en aumento constante.</span></li>
                         <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-500 mt-1"></i> <span>El activo se "apaga" al dejar de pagar.</span></li>
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-500 mt-1"></i> <span>Baja confianza del consumidor (Ad-blockers).</span></li>
                     </ul>
                 </div>
-                <!-- Inbound -->
-                <div class="bg-blue-50 border border-blue-100 rounded-2xl p-8 hover:shadow-xl hover:border-blue-300 transition-all transform hover:-translate-y-1">
+                <div class="bg-blue-50 border border-blue-100 rounded-2xl p-8 hover:shadow-xl transition-all">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-brand-primary">
                             <i class="fa-solid fa-magnet text-xl"></i>
@@ -145,132 +129,108 @@
                         <h3 class="text-2xl font-bold text-brand-dark">Inbound (Pull)</h3>
                     </div>
                     <ul class="space-y-4 text-slate-700">
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>Atrae con contenido útil y relevante.</span></li>
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>CAC decreciente a largo plazo (Efecto compuesto).</span></li>
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>Construye activos propios: Base de datos y SEO.</span></li>
-                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>Genera confianza y autoridad de marca.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>Atrae con contenido útil.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>CAC decreciente a largo plazo.</span></li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-check text-brand-accent mt-1"></i> <span>Construye activos propios.</span></li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Flywheel Interactivo -->
     <section id="flywheel" class="py-20 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold text-brand-dark">El Flywheel del Crecimiento</h2>
-                <p class="mt-4 text-slate-600">Pasa el mouse sobre cada fase para descubrir la métrica clave y la táctica principal.</p>
+                <p class="mt-4 text-slate-600">Pasa el mouse sobre cada fase para descubrir la métrica clave.</p>
             </div>
             <div class="grid md:grid-cols-4 gap-6">
-                <!-- Atraer -->
-                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-blue-100"></div>
-                    <i class="fa-solid fa-eye text-3xl text-brand-primary mb-4 relative z-10"></i>
-                    <h3 class="text-xl font-bold text-slate-800 mb-2 relative z-10">1. Atraer</h3>
-                    <p class="text-slate-600 text-sm relative z-10">Contenido educativo, SEO y GEO para ser encontrado.</p>
-                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <p class="text-xs font-bold text-brand-primary uppercase tracking-wider">Métrica Clave</p>
-                        <p class="text-lg font-semibold text-slate-800">Tráfico Orgánico & Citas en IA</p>
+                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer">
+                    <i class="fa-solid fa-eye text-3xl text-brand-primary mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">1. Atraer</h3>
+                    <p class="text-slate-600 text-sm">Contenido educativo y SEO.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-xs font-bold text-brand-primary uppercase">Métrica Clave</p>
+                        <p class="text-lg font-semibold">Tráfico Orgánico</p>
                     </div>
                 </div>
-                <!-- Convertir -->
-                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-emerald-50 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-emerald-100"></div>
-                    <i class="fa-solid fa-filter text-3xl text-brand-accent mb-4 relative z-10"></i>
-                    <h3 class="text-xl font-bold text-slate-800 mb-2 relative z-10">2. Convertir</h3>
-                    <p class="text-slate-600 text-sm relative z-10">Landing pages, lead magnets y formularios optimizados.</p>
-                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <p class="text-xs font-bold text-brand-accent uppercase tracking-wider">Métrica Clave</p>
-                        <p class="text-lg font-semibold text-slate-800">Tasa de Conversión (CVR)</p>
+                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer">
+                    <i class="fa-solid fa-filter text-3xl text-brand-accent mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">2. Convertir</h3>
+                    <p class="text-slate-600 text-sm">Landing pages y lead magnets.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-xs font-bold text-brand-accent uppercase">Métrica Clave</p>
+                        <p class="text-lg font-semibold">Tasa de Conversión</p>
                     </div>
                 </div>
-                <!-- Cerrar -->
-                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-purple-50 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-purple-100"></div>
-                    <i class="fa-solid fa-handshake text-3xl text-purple-600 mb-4 relative z-10"></i>
-                    <h3 class="text-xl font-bold text-slate-800 mb-2 relative z-10">3. Cerrar</h3>
-                    <p class="text-slate-600 text-sm relative z-10">Lead nurturing, email automatizado y alineación con ventas.</p>
-                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <p class="text-xs font-bold text-purple-600 uppercase tracking-wider">Métrica Clave</p>
-                        <p class="text-lg font-semibold text-slate-800">CAC & Ciclo de Venta</p>
+                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer">
+                    <i class="fa-solid fa-handshake text-3xl text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">3. Cerrar</h3>
+                    <p class="text-slate-600 text-sm">Nurturing y alineación con ventas.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-xs font-bold text-purple-600 uppercase">Métrica Clave</p>
+                        <p class="text-lg font-semibold">CAC y Ciclo de Venta</p>
                     </div>
                 </div>
-                <!-- Deleitar -->
-                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-amber-50 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-amber-100"></div>
-                    <i class="fa-solid fa-heart text-3xl text-amber-500 mb-4 relative z-10"></i>
-                    <h3 class="text-xl font-bold text-slate-800 mb-2 relative z-10">4. Deleitar</h3>
-                    <p class="text-slate-600 text-sm relative z-10">Onboarding, soporte excepcional y programas de referidos.</p>
-                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <p class="text-xs font-bold text-amber-600 uppercase tracking-wider">Métrica Clave</p>
-                        <p class="text-lg font-semibold text-slate-800">NRR (Retención Neta) & NPS</p>
+                <div class="group bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-xl hover:border-brand-primary transition-all duration-300 cursor-pointer">
+                    <i class="fa-solid fa-heart text-3xl text-amber-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">4. Deleitar</h3>
+                    <p class="text-slate-600 text-sm">Onboarding y referidos.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-xs font-bold text-amber-600 uppercase">Métrica Clave</p>
+                        <p class="text-lg font-semibold">NRR y NPS</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Buyer Persona Interactivo (Tabs) -->
     <section id="persona" class="py-20 bg-white">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-brand-dark">Arquetipo de Cliente: "María, Gerente de Marketing"</h2>
-                <p class="mt-4 text-slate-600">Haz clic en las pestañas para explorar su perfil psicológico y journey de compra.</p>
+                <h2 class="text-3xl font-bold text-brand-dark">Buyer Persona: "María, Gerente de Marketing"</h2>
             </div>
-            
             <div class="bg-slate-50 rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
                 <div class="grid md:grid-cols-3">
-                    <!-- Perfil Visual -->
                     <div class="bg-brand-dark p-8 text-white flex flex-col items-center text-center">
                         <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="María" class="w-32 h-32 rounded-full border-4 border-brand-accent mb-4 object-cover">
                         <h3 class="text-2xl font-bold">María González</h3>
                         <p class="text-blue-300 font-medium">Gerente de Marketing, PyME B2B</p>
-                        <div class="mt-6 space-y-2 text-sm text-slate-300 text-left w-full">
-                            <p><i class="fa-solid fa-briefcase w-6 text-center"></i> 35-45 años, CDMX</p>
-                            <p><i class="fa-solid fa-building w-6 text-center"></i> Empresa de 10-50 empleados</p>
-                            <p><i class="fa-solid fa-laptop w-6 text-center"></i> Usa LinkedIn y WhatsApp</p>
-                        </div>
                     </div>
-                    
-                    <!-- Tabs y Contenido -->
                     <div class="md:col-span-2 p-8">
-                        <!-- Botones de Tabs -->
                         <div class="flex space-x-2 border-b border-slate-200 mb-6 overflow-x-auto no-scrollbar">
-                            <button onclick="openTab(event, 'dolores')" class="tab-btn active-tab px-4 py-2 text-sm font-semibold text-brand-primary border-b-2 border-brand-primary focus:outline-none whitespace-nowrap">Dolores y Frustraciones</button>
-                            <button onclick="openTab(event, 'objetivos')" class="tab-btn px-4 py-2 text-sm font-semibold text-slate-500 hover:text-slate-700 border-b-2 border-transparent focus:outline-none whitespace-nowrap">Objetivos</button>
-                            <button onclick="openTab(event, 'journey')" class="tab-btn px-4 py-2 text-sm font-semibold text-slate-500 hover:text-slate-700 border-b-2 border-transparent focus:outline-none whitespace-nowrap">Journey de Compra</button>
-                            <button onclick="openTab(event, 'objeciones')" class="tab-btn px-4 py-2 text-sm font-semibold text-slate-500 hover:text-slate-700 border-b-2 border-transparent focus:outline-none whitespace-nowrap">Objeciones</button>
+                            <button onclick="openTab(event, 'dolores')" class="tab-btn px-4 py-2 text-sm font-semibold text-brand-primary border-b-2 border-brand-primary whitespace-nowrap">Dolores</button>
+                            <button onclick="openTab(event, 'objetivos')" class="tab-btn px-4 py-2 text-sm font-semibold text-slate-500 border-b-2 border-transparent whitespace-nowrap">Objetivos</button>
+                            <button onclick="openTab(event, 'journey')" class="tab-btn px-4 py-2 text-sm font-semibold text-slate-500 border-b-2 border-transparent whitespace-nowrap">Journey</button>
+                            <button onclick="openTab(event, 'objeciones')" class="tab-btn px-4 py-2 text-sm font-semibold text-slate-500 border-b-2 border-transparent whitespace-nowrap">Objeciones</button>
                         </div>
-                        
-                        <!-- Contenido de Tabs -->
-                        <div id="dolores" class="tab-content block animate-fade-in">
+                        <div id="dolores" class="tab-content block">
                             <ul class="space-y-3 text-slate-700">
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-triangle-exclamation text-amber-500 mt-1"></i> "No tengo tiempo para crear contenido de calidad consistentemente."</li>
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-triangle-exclamation text-amber-500 mt-1"></i> "Me cuesta demostrar el ROI de marketing a la dirección."</li>
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-triangle-exclamation text-amber-500 mt-1"></i> "El equipo de ventas se queja de que los leads no están calificados."</li>
+                                <li>• No tengo tiempo para crear contenido consistente.</li>
+                                <li>• Me cuesta demostrar el ROI a la dirección.</li>
+                                <li>• Ventas se queja de leads mal calificados.</li>
                             </ul>
                         </div>
-                        <div id="objetivos" class="tab-content hidden animate-fade-in">
+                        <div id="objetivos" class="tab-content hidden">
                             <ul class="space-y-3 text-slate-700">
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-bullseye text-brand-primary mt-1"></i> Reducir el Costo de Adquisición de Clientes (CAC) en un 20%.</li>
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-bullseye text-brand-primary mt-1"></i> Generar un pipeline predecible de 50 leads calificados al mes.</li>
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-bullseye text-brand-primary mt-1"></i> Posicionar a la empresa como referente en su nicho local.</li>
+                                <li>• Reducir CAC en 20%.</li>
+                                <li>• Generar 50 leads calificados al mes.</li>
+                                <li>• Posicionar a la empresa como referente.</li>
                             </ul>
                         </div>
-                        <div id="journey" class="tab-content hidden animate-fade-in">
-                            <div class="space-y-4">
-                                <div class="flex gap-4"><span class="font-bold text-brand-primary w-24">1. See:</span><span class="text-slate-600">Busca en Google "cómo generar más leads B2B".</span></div>
-                                <div class="flex gap-4"><span class="font-bold text-brand-primary w-24">2. Think:</span><span class="text-slate-600">Descarga una guía comparativa de herramientas de CRM.</span></div>
-                                <div class="flex gap-4"><span class="font-bold text-brand-primary w-24">3. Do:</span><span class="text-slate-600">Solicita una demo y evalúa el precio vs. soporte.</span></div>
-                                <div class="flex gap-4"><span class="font-bold text-brand-primary w-24">4. Care:</span><span class="text-slate-600">Espera un onboarding rápido y material de capacitación.</span></div>
+                        <div id="journey" class="tab-content hidden">
+                            <div class="space-y-3">
+                                <p><strong class="text-brand-primary">See:</strong> Busca en Google "cómo generar leads".</p>
+                                <p><strong class="text-brand-primary">Think:</strong> Descarga una guía comparativa.</p>
+                                <p><strong class="text-brand-primary">Do:</strong> Solicita demo.</p>
+                                <p><strong class="text-brand-primary">Care:</strong> Espera onboarding rápido.</p>
                             </div>
                         </div>
-                        <div id="objeciones" class="tab-content hidden animate-fade-in">
+                        <div id="objeciones" class="tab-content hidden">
                             <ul class="space-y-3 text-slate-700">
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> "Es muy caro para mi presupuesto actual."</li>
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> "No sé si funcionará para mi industria específica."</li>
-                                <li class="flex items-start gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> "Implementar esto me va a quitar tiempo de mis tareas diarias."</li>
+                                <li>• Es muy caro para mi presupuesto.</li>
+                                <li>• No sé si funcionará en mi industria.</li>
+                                <li>• Me quitará tiempo de mis tareas diarias.</li>
                             </ul>
                         </div>
                     </div>
@@ -279,62 +239,53 @@
         </div>
     </section>
 
-    <!-- Calculadora ROI Interactiva -->
-    <section id="calculadora" class="py-20 bg-brand-dark text-white relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-primary/20 rounded-full blur-3xl -mr-20 -mt-20"></div>
-        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-accent/10 rounded-full blur-3xl -ml-20 -mb-20"></div>
-        
-        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="calculadora" class="py-20 bg-brand-dark text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
                 <h2 class="text-3xl font-bold">Calculadora de ROI Inbound</h2>
-                <p class="mt-4 text-slate-300">Simula el impacto financiero de una estrategia de 12 meses. (Basado en heurísticas B2B: 60% margen, 3 años de vida útil del cliente).</p>
+                <p class="mt-4 text-slate-300">Simula el impacto financiero de una estrategia de 12 meses.</p>
             </div>
-
-            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20 shadow-2xl">
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
                 <div class="grid md:grid-cols-2 gap-8">
-                    <!-- Inputs -->
                     <div class="space-y-5">
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1">Inversión Mensual en Inbound ($ MXN)</label>
-                            <input type="number" id="inversion" value="50000" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition">
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Inversión Mensual (MXN)</label>
+                            <input type="number" id="inversion" value="50000" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent outline-none">
                         </div>
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1">Leads Generados por Mes</label>
-                            <input type="number" id="leads" value="100" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition">
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Leads por Mes</label>
+                            <input type="number" id="leads" value="100" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent outline-none">
                         </div>
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1">Tasa de Cierre de Leads (%)</label>
-                            <input type="number" id="tasaCierre" value="20" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition">
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Tasa de Cierre (%)</label>
+                            <input type="number" id="tasaCierre" value="20" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent outline-none">
                         </div>
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1">Ticket Promedio Anual por Cliente ($ MXN)</label>
-                            <input type="number" id="ticket" value="120000" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition">
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Ticket Anual (MXN)</label>
+                            <input type="number" id="ticket" value="120000" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-brand-accent outline-none">
                         </div>
-                        <button onclick="calcularROI()" class="w-full bg-brand-accent hover:bg-emerald-600 text-white font-bold py-4 rounded-lg shadow-lg transition-all transform hover:scale-[1.02] mt-4">
-                            <i class="fa-solid fa-calculator mr-2"></i> Calcular Proyección
+                        <button onclick="calcularROI()" class="w-full bg-brand-accent hover:bg-emerald-600 text-white font-bold py-4 rounded-lg transition-all">
+                            <i class="fa-solid fa-calculator mr-2"></i> Calcular
                         </button>
                     </div>
-
-                    <!-- Resultados -->
                     <div class="bg-slate-900/50 rounded-xl p-6 border border-slate-700 flex flex-col justify-center space-y-6">
                         <div class="text-center">
-                            <p class="text-slate-400 text-sm uppercase tracking-wider font-semibold">Clientes Nuevos / Mes</p>
-                            <p id="res-clientes" class="text-4xl font-bold text-white mt-1">20</p>
+                            <p class="text-slate-400 text-sm uppercase">Clientes / Mes</p>
+                            <p id="res-clientes" class="text-4xl font-bold text-white">20</p>
                         </div>
                         <div class="grid grid-cols-2 gap-4">
                             <div class="bg-slate-800 p-4 rounded-lg text-center">
-                                <p class="text-slate-400 text-xs uppercase">CAC Estimado</p>
-                                <p id="res-cac" class="text-2xl font-bold text-blue-400 mt-1">$2,500</p>
+                                <p class="text-slate-400 text-xs uppercase">CAC</p>
+                                <p id="res-cac" class="text-2xl font-bold text-blue-400">$2,500</p>
                             </div>
                             <div class="bg-slate-800 p-4 rounded-lg text-center">
-                                <p class="text-slate-400 text-xs uppercase">LTV Estimado</p>
-                                <p id="res-ltv" class="text-2xl font-bold text-emerald-400 mt-1">$216,000</p>
+                                <p class="text-slate-400 text-xs uppercase">LTV</p>
+                                <p id="res-ltv" class="text-2xl font-bold text-emerald-400">$216,000</p>
                             </div>
                         </div>
-                        <div class="bg-gradient-to-r from-blue-900/50 to-emerald-900/50 p-6 rounded-lg border border-emerald-500/30 text-center">
-                            <p class="text-emerald-300 text-sm uppercase tracking-wider font-semibold">ROI Anual Proyectado</p>
-                            <p id="res-roi" class="text-5xl font-extrabold text-emerald-400 mt-2 drop-shadow-lg">2,492%</p>
-                            <p class="text-xs text-slate-400 mt-2">*Cifras ilustrativas basadas en modelo de la tesis.</p>
+                        <div class="bg-gradient-to-r from-blue-900/50 to-emerald-900/50 p-6 rounded-lg text-center">
+                            <p class="text-emerald-300 text-sm uppercase">ROI Anual</p>
+                            <p id="res-roi" class="text-5xl font-extrabold text-emerald-400">2,492%</p>
                         </div>
                     </div>
                 </div>
@@ -342,46 +293,29 @@
         </div>
     </section>
 
-    <!-- Casos de Éxito -->
     <section id="casos" class="py-20 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-brand-dark">Casos Reales de Aplicación</h2>
-                <p class="mt-4 text-slate-600">Evidencia de cómo el inbound resuelve problemas específicos de mercado.</p>
+                <h2 class="text-3xl font-bold text-brand-dark">Casos Reales</h2>
             </div>
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Caso 1 -->
-                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200 hover:shadow-lg transition-all">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 font-bold">H</div>
-                        <h3 class="text-xl font-bold text-slate-800">HubSpot</h3>
-                    </div>
-                    <p class="text-slate-600 text-sm mb-4"><strong>La coherencia como modelo:</strong> No solo venden inbound, lo practican. Su blog, academia gratuita y CRM free actúan como imanes masivos de demanda.</p>
-                    <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded font-semibold">B2B SaaS Global</span>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                    <h3 class="text-xl font-bold mb-3">HubSpot</h3>
+                    <p class="text-slate-600 text-sm">Coherencia entre producto y práctica. Blog, academia y CRM gratuito como imanes de demanda.</p>
                 </div>
-                <!-- Caso 2 -->
-                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200 hover:shadow-lg transition-all">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 font-bold">N</div>
-                        <h3 class="text-xl font-bold text-slate-800">Nubank</h3>
-                    </div>
-                    <p class="text-slate-600 text-sm mb-4"><strong>Educación en mercado desconfiado:</strong> Usaron contenido financiero transparente y lenguaje simple para ganar la confianza de millones de no bancarizados en LatAm.</p>
-                    <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded font-semibold">Fintech LatAm</span>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                    <h3 class="text-xl font-bold mb-3">Nubank</h3>
+                    <p class="text-slate-600 text-sm">Educación financiera en un mercado desconfiado. Transparencia como requisito de supervivencia.</p>
                 </div>
-                <!-- Caso 3 -->
-                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200 hover:shadow-lg transition-all">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold">K</div>
-                        <h3 class="text-xl font-bold text-slate-800">Kueski</h3>
-                    </div>
-                    <p class="text-slate-600 text-sm mb-4"><strong>Transparencia regulatoria:</strong> Calculadoras de crédito y blogs educativos que desmitifican el score crediticio, equilibrando inbound con compliance de CONDUSEF.</p>
-                    <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-semibold">Fintech México</span>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                    <h3 class="text-xl font-bold mb-3">Kueski</h3>
+                    <p class="text-slate-600 text-sm">Calculadoras y blogs educativos equilibrando inbound con cumplimiento de CONDUSEF.</p>
                 </div>
             </div>
         </div>
     </section>
 
-        <!-- Footer -->
+    <!-- Footer con contador integrado -->
     <footer class="bg-brand-dark text-slate-400 py-12 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="text-center md:text-left">
@@ -389,23 +323,96 @@
                     <i class="fa-solid fa-bullseye text-brand-primary text-xl"></i>
                     <span class="font-bold text-lg text-white">IM Decision Lab</span>
                 </div>
-                <p class="text-sm">Trabajo final de semestre · Licenciatura en Marketing Digital</p>
-                <p class="text-xs mt-1">© 2026. Desarrollado con fines académicos.</p>
-                
-                <!-- Contador de Visitas -->
-                <div class="mt-4 flex items-center justify-center md:justify-start gap-2">
+                <p class="text-sm">Trabajo final de semestre · Marketing Digital</p>
+                <p class="text-xs mt-1">© 2026 · Iván [Tu Apellido] · Docente: Mtro. Alberto Casimiro Andrade</p>
+                <div class="mt-5 inline-flex items-center gap-3 bg-slate-800/60 border border-slate-700 rounded-full px-4 py-2">
                     <i class="fa-solid fa-eye text-brand-accent"></i>
-                    <span class="text-xs text-slate-500">Visitas a esta página:</span>
-                    <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Flabivan.github.io%2Finbound-marketing-9603625k%2F&count_bg=%2310b981&title_bg=%230f172a&icon=&icon_color=%23E7E7E7&title=&edge_flat=false" alt="Contador de visitas" class="h-6">
+                    <span class="text-xs text-slate-400 uppercase tracking-wider">Visitas</span>
+                    <span id="visit-counter" class="text-lg font-extrabold text-emerald-400">—</span>
                 </div>
             </div>
             <div class="flex gap-4">
                 <a href="https://github.com/labivan/inbound-marketing-9603625k" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-primary hover:text-white transition-colors">
                     <i class="fa-brands fa-github text-xl"></i>
                 </a>
-                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors">
-                    <i class="fa-brands fa-linkedin-in text-xl"></i>
-                </a>
             </div>
         </div>
     </footer>
+
+    <!-- Scripts al final -->
+    <script>
+        // Barra de progreso
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+
+        // Menú móvil
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Tabs del Buyer Persona
+        function openTab(evt, tabName) {
+            let tabContents = document.getElementsByClassName("tab-content");
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.add("hidden");
+                tabContents[i].classList.remove("block");
+            }
+            let tabLinks = document.getElementsByClassName("tab-btn");
+            for (let i = 0; i < tabLinks.length; i++) {
+                tabLinks[i].classList.remove("text-brand-primary", "border-brand-primary");
+                tabLinks[i].classList.add("text-slate-500", "border-transparent");
+            }
+            document.getElementById(tabName).classList.remove("hidden");
+            document.getElementById(tabName).classList.add("block");
+            evt.currentTarget.classList.remove("text-slate-500", "border-transparent");
+            evt.currentTarget.classList.add("text-brand-primary", "border-brand-primary");
+        }
+
+        // Calculadora ROI
+        function calcularROI() {
+            const inversionMensual = parseFloat(document.getElementById('inversion').value) || 0;
+            const leads = parseFloat(document.getElementById('leads').value) || 0;
+            const tasaCierre = parseFloat(document.getElementById('tasaCierre').value) || 0;
+            const ticket = parseFloat(document.getElementById('ticket').value) || 0;
+
+            const clientesPorMes = Math.round(leads * (tasaCierre / 100));
+            const inversionAnual = inversionMensual * 12;
+            const clientesAnuales = clientesPorMes * 12;
+            const cac = clientesPorMes > 0 ? inversionMensual / clientesPorMes : 0;
+            const ltv = ticket * 0.6 * 3;
+            const roi = inversionAnual > 0 ? (((clientesAnuales * ltv) - inversionAnual) / inversionAnual) * 100 : 0;
+
+            document.getElementById('res-clientes').innerText = clientesPorMes;
+            document.getElementById('res-cac').innerText = "$" + cac.toLocaleString('es-MX', {maximumFractionDigits: 0});
+            document.getElementById('res-ltv').innerText = "$" + ltv.toLocaleString('es-MX', {maximumFractionDigits: 0});
+            const roiElement = document.getElementById('res-roi');
+            roiElement.innerText = roi.toLocaleString('es-MX', {maximumFractionDigits: 0}) + "%";
+            roiElement.classList.toggle('text-red-400', roi < 0);
+            roiElement.classList.toggle('text-emerald-400', roi >= 0);
+        }
+
+        // Contador de visitas
+        async function cargarContador() {
+            const el = document.getElementById('visit-counter');
+            try {
+                const res = await fetch('https://api.counterapi.dev/v1/labivan/inboundlab/up', { cache: 'no-store' });
+                const data = await res.json();
+                const n = (typeof data === 'object') ? (data.count ?? data.value) : data;
+                el.textContent = Number(n).toLocaleString('es-MX');
+            } catch (e) {
+                el.textContent = '1';
+            }
+        }
+
+        // Ejecutar al cargar
+        window.onload = function() {
+            calcularROI();
+            cargarContador();
+        };
+    </script>
+</body>
+</html>
