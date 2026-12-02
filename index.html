@@ -381,19 +381,26 @@
         </div>
     </section>
 
-    <!-- Footer -->
+        <!-- Footer -->
     <footer class="bg-brand-dark text-slate-400 py-12 border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="text-center md:text-left">
                 <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
                     <i class="fa-solid fa-bullseye text-brand-primary text-xl"></i>
-                    <span class="font-bold text-lg text-white">IM Decision Lab (Ivan Camacho)</span>
+                    <span class="font-bold text-lg text-white">IM Decision Lab</span>
                 </div>
                 <p class="text-sm">Trabajo final de semestre · Licenciatura en Marketing Digital</p>
                 <p class="text-xs mt-1">© 2026. Desarrollado con fines académicos.</p>
+                
+                <!-- Contador de Visitas -->
+                <div class="mt-4 flex items-center justify-center md:justify-start gap-2">
+                    <i class="fa-solid fa-eye text-brand-accent"></i>
+                    <span class="text-xs text-slate-500">Visitas a esta página:</span>
+                    <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Flabivan.github.io%2Finbound-marketing-9603625k%2F&count_bg=%2310b981&title_bg=%230f172a&icon=&icon_color=%23E7E7E7&title=&edge_flat=false" alt="Contador de visitas" class="h-6">
+                </div>
             </div>
             <div class="flex gap-4">
-                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-primary hover:text-white transition-colors">
+                <a href="https://github.com/labivan/inbound-marketing-9603625k" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-primary hover:text-white transition-colors">
                     <i class="fa-brands fa-github text-xl"></i>
                 </a>
                 <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors">
@@ -402,94 +409,3 @@
             </div>
         </div>
     </footer>
-
-    <!-- JAVASCRIPT: Toda la interactividad -->
-    <script>
-        // 1. Barra de Progreso de Lectura
-        window.onscroll = function() {
-            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            let scrolled = (winScroll / height) * 100;
-            document.getElementById("progress-bar").style.width = scrolled + "%";
-        };
-
-        // 2. Menú Móvil
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-        });
-
-        // 3. Tabs del Buyer Persona
-        function openTab(evt, tabName) {
-            // Ocultar todo el contenido
-            let tabContents = document.getElementsByClassName("tab-content");
-            for (let i = 0; i < tabContents.length; i++) {
-                tabContents[i].classList.add("hidden");
-                tabContents[i].classList.remove("block");
-            }
-            // Quitar clase activa de todos los botones
-            let tabLinks = document.getElementsByClassName("tab-btn");
-            for (let i = 0; i < tabLinks.length; i++) {
-                tabLinks[i].classList.remove("text-brand-primary", "border-brand-primary");
-                tabLinks[i].classList.add("text-slate-500", "border-transparent");
-            }
-            // Mostrar el tab actual y activar el botón
-            document.getElementById(tabName).classList.remove("hidden");
-            document.getElementById(tabName).classList.add("block");
-            evt.currentTarget.classList.remove("text-slate-500", "border-transparent");
-            evt.currentTarget.classList.add("text-brand-primary", "border-brand-primary");
-        }
-
-        // 4. Calculadora de ROI Funcional
-        function calcularROI() {
-            // Obtener valores
-            const inversionMensual = parseFloat(document.getElementById('inversion').value) || 0;
-            const leads = parseFloat(document.getElementById('leads').value) || 0;
-            const tasaCierre = parseFloat(document.getElementById('tasaCierre').value) || 0;
-            const ticket = parseFloat(document.getElementById('ticket').value) || 0;
-
-            // Cálculos (Heurística B2B: Margen 60%, Vida útil 3 años)
-            const clientesPorMes = Math.round(leads * (tasaCierre / 100));
-            const inversionAnual = inversionMensual * 12;
-            const clientesAnuales = clientesPorMes * 12;
-            
-            let cac = 0;
-            if (clientesPorMes > 0) {
-                cac = inversionMensual / clientesPorMes;
-            }
-
-            // LTV = Ticket * Margen (0.6) * Años de retención (3)
-            const ltv = ticket * 0.6 * 3; 
-            
-            let roi = 0;
-            if (inversionAnual > 0) {
-                const ingresoTotal = clientesAnuales * ltv;
-                roi = ((ingresoTotal - inversionAnual) / inversionAnual) * 100;
-            }
-
-            // Actualizar DOM con animación simple
-            document.getElementById('res-clientes').innerText = clientesPorMes;
-            document.getElementById('res-cac').innerText = "$" + cac.toLocaleString('es-MX', {maximumFractionDigits: 0});
-            document.getElementById('res-ltv').innerText = "$" + ltv.toLocaleString('es-MX', {maximumFractionDigits: 0});
-            
-            const roiElement = document.getElementById('res-roi');
-            roiElement.innerText = roi.toLocaleString('es-MX', {maximumFractionDigits: 0}) + "%";
-            
-            // Cambiar color si el ROI es negativo
-            if (roi < 0) {
-                roiElement.classList.remove('text-emerald-400');
-                roiElement.classList.add('text-red-400');
-            } else {
-                roiElement.classList.remove('text-red-400');
-                roiElement.classList.add('text-emerald-400');
-            }
-        }
-
-        // Ejecutar cálculo inicial al cargar
-        window.onload = function() {
-            calcularROI();
-        };
-    </script>
-</body>
-</html>
